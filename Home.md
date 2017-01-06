@@ -2,5 +2,5 @@ This is the homepage of the wiki for the SAFS time series class (Fish 507) co-ta
 
 The purpose of the repository serves twofold: first to deploy code associated with the class, and second to field questions or issues that come up (homeworks, labs, general coding). 
 
-Have a question? Enter a new 'issue' by clicking the button on the top left of the page.
+Have a question? Enter a new 'issue' by clicking the [button](https://github.com/eric-ward/safs-timeseries/issues) on the top left of the page.
  
